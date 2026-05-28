@@ -1,0 +1,118 @@
+* {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+html,
+body {
+  padding: 0;
+  margin: 0;
+  background-color: beige;
+}
+
+#header {
+  padding: 20px;
+  display: block;
+  position: sticky;
+  top: 0;
+  background-color: #412d15;
+  z-index: 5;
+}
+nav h1 {
+  position: absolute;
+  top: 0px;
+  font-weight: 700;
+  font-size: 48px;
+  margin: 0 0 16px 40px;
+}
+
+section {
+  padding: 32px 64px;
+}
+#landing h1 {
+  font-size: 50px;
+  margin-left: 80px;
+}
+
+#landing p {
+  font-size: 35px;
+  padding: 10px;
+  margin-top: 80px;
+  width: 600px;
+  margin-left: 80px;
+}
+
+a {
+  text-decoration: none;
+  font-size: 24px;
+  color: ivory;
+  position: relative;
+  left: 800px;
+  margin-left: 50px;
+}
+
+#landing img {
+  width: 700px;
+  height: 500px;
+  border-radius: 30px;
+  position: absolute;
+  right: 160px;
+  top: 100px;
+}
+
+.btn-join {
+  background-color: #6f4e37;
+  display: inline;
+  color: ivory;
+  border: none;
+  padding: 15px 35px;
+  font-size: 22px;
+  border-radius: 12px;
+  cursor: pointer;
+  margin: 0 0 16px 100px;
+}
+
+#services h1 {
+  font-size: 50px;
+  margin-left: 80px;
+}
+
+.service-menu {
+  display: inline;
+}
+
+.service-menu-item {
+  box-shadow: 0 5px 5px rgba(0, 0, 0, 0.75);
+  margin-left: 12px;
+  display: inline-block;
+  padding: 24px;
+}
+
+.service-menu-item h2 {
+  font-size: 25px;
+  text-align: center;
+}
+
+.service-menu-item p {
+  font-size: 15px;
+}
+
+.service-menu-item img {
+  width: 450px;
+  height: 450px;
+  border-radius: 10px;
+}
+
+footer {
+  padding: 8px;
+  background-color: #412d15;
+}
+footer p {
+  color: wheat;
+  text-align: center;
+  font-size: 18px;
+}
+
+.wa-image img {
+  position: fixed;
+  bottom: 30px;
+  left: 0;
+}
